@@ -121,6 +121,7 @@ See **[github.com/Olaf-laboratory](https://github.com/Olaf-laboratory)** – Bos
 * [tapo-c200-unbrick-uart-recovery](https://github.com/Olaf-laboratory/tapo-c200-unbrick-uart-recovery) – Tapo C200 v1 unbrick – UART console + hidden Ethernet recovery
 * [solax-ev-charger-solar-home-assistant](https://github.com/Olaf-laboratory/solax-ev-charger-solar-home-assistant) – SolaX X3-HAC EV charger – smart solar & off-peak charging (blueprints)
 * [home-assistant-voice-pe-custom-wake-word](https://github.com/Olaf-laboratory/home-assistant-voice-pe-custom-wake-word) – Voice PE – train your own wake word (Home Assistant add-on)
+* [beko-freezer-panel-esphome](https://github.com/Olaf-laboratory/beko-freezer-panel-esphome) – Beko freezer – display panel sniffer + door contact
 
 ## Author
 
